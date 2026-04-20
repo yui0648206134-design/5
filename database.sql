@@ -1,0 +1,8 @@
+CREATE DATABASE lab5;
+
+USE lab5;
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100)
+);
